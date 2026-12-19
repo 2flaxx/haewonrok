@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menu'),n=document.querySelector('nav');if(b&&n)b.addEventListener('click',()=>n.classList.toggle('open'));let p=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')===p)a.classList.add('active')})});
